@@ -16,7 +16,12 @@ sw.kyungbock@gmail.com<br>
 
 [[노래를 신청하세요]](https://goo.gl/forms/6QU4M9jusAlXaaCL2) <br>
 
+***
+
+
 ## [수업목차]<br>
+[2] 순서도(Flow Chat) <br>
 [[1] 오리엔테이션](https://github.com/swKyungbock/2019/wiki/1.-%EC%98%A4%EB%A6%AC%EC%97%94%ED%85%8C%EC%9D%B4%EC%85%98)<br>
+
 
 
