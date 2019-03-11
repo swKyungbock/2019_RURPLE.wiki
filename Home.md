@@ -13,7 +13,7 @@ sw.kyungbock@gmail.com<br>
 경복관 : 컴퓨터실습실<br>
 
 ***
-
+## DJ-솦! <br>
 [[노래를 신청하세요~♬]](https://goo.gl/forms/6QU4M9jusAlXaaCL2) <br>
 
 ***
