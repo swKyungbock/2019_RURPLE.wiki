@@ -14,7 +14,7 @@ sw.kyungbock@gmail.com<br>
 
 ***
 
-[[노래를 신청하세요]](https://goo.gl/forms/6QU4M9jusAlXaaCL2) <br>
+[[노래를 신청하세요~♬]](https://goo.gl/forms/6QU4M9jusAlXaaCL2) <br>
 
 ***
 
