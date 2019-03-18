@@ -9,9 +9,15 @@
 
 
 ## [수업목차]<br>
+[3] RUR-PLE(러플) 시작하기
 [[2] 순서도(Flow Chat)](https://github.com/swKyungbock/2019/wiki/2.-%EC%88%9C%EC%84%9C%EB%8F%84(Flow-Chat)) <br>
 [[1] 오리엔테이션](https://github.com/swKyungbock/2019/wiki/1.-%EC%98%A4%EB%A6%AC%EC%97%94%ED%85%8C%EC%9D%B4%EC%85%98)<br>
 
+
+***
+## RUR-PLE(러플) 관련 자료
+1. RUR-PLE 설치하기
+2. RUR-PLE 러플 배우기
 
 ***
 
