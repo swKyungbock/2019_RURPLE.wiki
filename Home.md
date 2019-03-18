@@ -16,8 +16,8 @@
 
 ***
 ## RUR-PLE(러플) 관련 자료
-1. RUR-PLE 설치하기
-2. RUR-PLE 러플 배우기
+1. RUR-PLE 설치하기: [http://rur-ple.sourceforge.net](https://sourceforge.net/projects/rur-ple/files/rur-ple/rurple1.0rc3/)
+2. RUR-PLE 러플 배우기 : [Learning Python : Child's Play with RUR-PLE! 한국어 자료](http://statkclee.github.io/rur-ple/RUR-PLE_Korean_ver_1_1.pdf)
 
 ***
 
