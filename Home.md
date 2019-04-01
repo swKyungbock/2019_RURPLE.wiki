@@ -8,7 +8,7 @@
 ***
 
 
-## [수업목차]<br>
+## [수업목차] - [구글 문서 관리하기](https://github.com/swKyungbock/2019/blob/master/%EA%B5%AC%EA%B8%80%EB%AC%B8%EC%84%9C%EA%B4%80%EB%A6%AC%EB%B2%95.pdf)<br>
 [[5] RUR-PLE(러플) 사용자 정의 함수 : 4월 1주](https://github.com/swKyungbock/2019/wiki/5.-RUR-PLE(%EB%9F%AC%ED%94%8C)-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EC%9D%98-%ED%95%A8%EC%88%98)<br>
 --------------------------------------------------------------------------------------------------------------<br>
 [[4] RUR-PLE(러플) 비퍼, 벽 다루기 : 3월 4주](https://github.com/swKyungbock/2019/wiki/4.-RUR-PLE(%EB%9F%AC%ED%94%8C)-%EB%B9%84%ED%8D%BC,-%EB%B2%BD-%EB%8B%A4%EB%A3%A8%EA%B8%B0)<br>
