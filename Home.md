@@ -9,7 +9,7 @@
 
 
 ## [수업목차] - [구글 문서 관리하기](https://github.com/swKyungbock/2019/blob/master/%EA%B5%AC%EA%B8%80%EB%AC%B8%EC%84%9C%EA%B4%80%EB%A6%AC%EB%B2%95.pdf)<br>
-[[9] RUR-PLE(러플) if~else문 : 5월 3주]](https://github.com/swKyungbock/2019/wiki/9.-RUR-PLE(%EB%9F%AC%ED%94%8C)-if_else%EB%AC%B8)<br>
+[[9] RUR-PLE(러플) if~else문 : 5월 3주](https://github.com/swKyungbock/2019/wiki/9.-RUR-PLE(%EB%9F%AC%ED%94%8C)-if_else%EB%AC%B8)<br>
 [[8] RUR-PLE(러플) 변수, 센서함수, 조건문 : 5월 2주](https://github.com/swKyungbock/2019/wiki/8.-RUR-PLE(%EB%9F%AC%ED%94%8C)-%EB%B3%80%EC%88%98,-%EC%84%BC%EC%84%9C%ED%95%A8%EC%88%98,-%EC%A1%B0%EA%B1%B4%EB%AC%B8)<br>
 --------------------------------------------------------------------------------------------------------------<br>
 [[7] RUR-PLE(러플) 수행평가 : 4월 3주](https://github.com/swKyungbock/2019/wiki/7.-RUR-PLE(%EB%9F%AC%ED%94%8C)-%EC%88%98%ED%96%89%ED%8F%89%EA%B0%80)<br>
