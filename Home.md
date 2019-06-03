@@ -9,6 +9,7 @@
 
 
 ## [수업목차] - [구글 문서 관리하기](https://github.com/swKyungbock/2019/blob/master/%EA%B5%AC%EA%B8%80%EB%AC%B8%EC%84%9C%EA%B4%80%EB%A6%AC%EB%B2%95.pdf)<br>
+[12] RUR-PLE(러플) 종합실습 : 6월 1주]<br>
 [[11] RUR-PLE(러플) while문 : 5월 5주](https://github.com/swKyungbock/2019/wiki/11.-RUR-PLE(%EB%9F%AC%ED%94%8C)-while%EB%AC%B8)<br>
 [[10] RUR-PLE(러플) if~ elif~ else문, 논리연산자, 반복문 : 5월 4주](https://github.com/swKyungbock/2019/wiki/10.-RUR-PLE(%EB%9F%AC%ED%94%8C)-if~-elif~-else%EB%AC%B8,-%EB%85%BC%EB%A6%AC%EC%97%B0%EC%82%B0%EC%9E%90,-%EB%B0%98%EB%B3%B5%EB%AC%B8)<br>
 [[9] RUR-PLE(러플) if~else문 : 5월 3주](https://github.com/swKyungbock/2019/wiki/9.-RUR-PLE(%EB%9F%AC%ED%94%8C)-if_else%EB%AC%B8)<br>
