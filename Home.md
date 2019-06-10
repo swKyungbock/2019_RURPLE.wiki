@@ -11,7 +11,7 @@
 ## [수업목차] - [구글 문서 관리하기](https://github.com/swKyungbock/2019/blob/master/%EA%B5%AC%EA%B8%80%EB%AC%B8%EC%84%9C%EA%B4%80%EB%A6%AC%EB%B2%95.pdf)<br>
 [15] 교과서 내용정리 & 수행평가 확인 : 6월 4주<br>
 [14] RUR-PLE(러플) 수행평가 & 교과서 내용정리 : 6월 3주<br>
-[13] RUR-PLE(러플) 종합실습 2 : 6월 2주<br>
+[[13] RUR-PLE(러플) 종합실습 2 : 6월 2주](https://github.com/swKyungbock/2019/blob/master/12_%EB%9F%AC%ED%94%8C11%EC%B0%A8%EC%8B%9C_%EC%A2%85%ED%95%A9%EB%AC%B8%EC%A0%9C2.pdf)<br>
 [[12] RUR-PLE(러플) 종합실습 : 6월 1주](https://github.com/swKyungbock/2019/wiki/12.-RUR-PLE-%EC%A2%85%ED%95%A9%EC%8B%A4%EC%8A%B5)<br>
 --------------------------------------------------------------------------------------------------------------<br>
 [[11] RUR-PLE(러플) while문 : 5월 5주](https://github.com/swKyungbock/2019/wiki/11.-RUR-PLE(%EB%9F%AC%ED%94%8C)-while%EB%AC%B8)<br>
